@@ -1,4 +1,4 @@
-<!-- Premium GitHub Profile README for @talhaali404 -->
+![Syed Talha Ali — Developer Profile Banner](assets/profile-banner.svg)
 
 <div align="center">
 
