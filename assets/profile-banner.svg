@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050b16"/><stop offset=".55" stop-color="#071a2c"/><stop offset="1" stop-color="#02060d"/></linearGradient>
+ <linearGradient id="cyan" x2="1"><stop stop-color="#06b6d4"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#0ea5e9" stop-opacity=".28"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#1e3a5f" stroke-opacity=".35" stroke-width="1"/></pattern>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1600" height="520" rx="26" fill="url(#bg)"/>
+<rect width="1600" height="520" rx="26" fill="url(#grid)"/>
+<circle cx="1420" cy="70" r="330" fill="url(#glow)"/>
+<circle cx="150" cy="450" r="280" fill="url(#glow)"/>
+<path d="M0 430 C260 320 340 560 650 420 S1100 330 1600 410" fill="none" stroke="#0ea5e9" stroke-opacity=".22" stroke-width="2"/>
+<path d="M0 455 C280 345 380 565 680 445 S1130 350 1600 435" fill="none" stroke="#2563eb" stroke-opacity=".2" stroke-width="2"/>
+<!-- workstation -->
+<g transform="translate(54 78)">
+ <rect x="0" y="0" width="430" height="292" rx="18" fill="#081321" stroke="#164e75" stroke-width="2"/>
+ <rect x="17" y="18" width="396" height="252" rx="10" fill="#020914" stroke="#0e7490"/>
+ <rect x="17" y="18" width="396" height="30" rx="8" fill="#10243a"/>
+ <circle cx="36" cy="33" r="5" fill="#fb7185"/><circle cx="55" cy="33" r="5" fill="#fbbf24"/><circle cx="74" cy="33" r="5" fill="#34d399"/>
+ <g font-family="monospace" font-size="14">
+  <text x="38" y="82" fill="#38bdf8">const</text><text x="92" y="82" fill="#e2e8f0"> developer = {</text>
+  <text x="56" y="112" fill="#a78bfa">name:</text><text x="112" y="112" fill="#86efac"> "Talha Ali",</text>
+  <text x="56" y="142" fill="#a78bfa">focus:</text><text x="112" y="142" fill="#86efac"> ["Web", "AI", "Backend"],</text>
+  <text x="56" y="172" fill="#a78bfa">build:</text><text x="112" y="172" fill="#86efac"> "real-world solutions"</text>
+  <text x="38" y="202" fill="#38bdf8">};</text>
+  <text x="38" y="238" fill="#64748b">// turning ideas into software_</text>
+ </g>
+ <path d="M-20 300H450L490 330H-60Z" fill="#0b1b2b" stroke="#164e75"/>
+ <rect x="125" y="310" width="190" height="8" rx="4" fill="#164e75"/>
+</g>
+<!-- identity -->
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="550" y="132" fill="#7dd3fc" font-size="23" letter-spacing="7">SOFTWARE ENGINEERING • FULL-STACK DEVELOPMENT</text>
+ <text x="545" y="225" fill="#f8fafc" font-size="76" font-weight="700">SYED TALHA <tspan fill="#22d3ee">ALI</tspan></text>
+ <text x="552" y="275" fill="#cbd5e1" font-size="27">Developer  /  Builder  /  Problem Solver</text>
+ <rect x="550" y="312" width="520" height="2" fill="url(#cyan)"/>
+ <text x="552" y="354" fill="#e2e8f0" font-size="23">Building practical software with AI, automation</text>
+ <text x="552" y="387" fill="#e2e8f0" font-size="23">and scalable web technologies.</text>
+ <!-- tags -->
+ <g font-size="16" font-weight="600">
+  <rect x="550" y="425" width="168" height="42" rx="21" fill="#0b2238" stroke="#0891b2"/><text x="634" y="452" fill="#67e8f9" text-anchor="middle">WEB DEVELOPMENT</text>
+  <rect x="732" y="425" width="130" height="42" rx="21" fill="#0b2238" stroke="#0891b2"/><text x="797" y="452" fill="#67e8f9" text-anchor="middle">AI / ML</text>
+  <rect x="876" y="425" width="142" height="42" rx="21" fill="#0b2238" stroke="#0891b2"/><text x="947" y="452" fill="#67e8f9" text-anchor="middle">BACKEND</text>
+ </g>
+</g>
+<!-- project panel -->
+<g transform="translate(1110 112)" font-family="Arial, Helvetica, sans-serif">
+ <text x="0" y="0" fill="#7dd3fc" font-size="18" font-weight="700" letter-spacing="4">CURRENT BUILDS</text>
+ <g transform="translate(0 28)">
+  <rect width="420" height="82" rx="13" fill="#081827" stroke="#155e75"/>
+  <circle cx="38" cy="41" r="18" fill="#083344"/><path d="M31 41h14M38 34v14" stroke="#67e8f9" stroke-width="3" stroke-linecap="round"/>
+  <text x="72" y="36" fill="#f8fafc" font-size="22" font-weight="700">RescueIQ</text><text x="72" y="61" fill="#94a3b8" font-size="15">AI emergency intelligence platform</text>
+ </g>
+ <g transform="translate(0 126)">
+  <rect width="420" height="82" rx="13" fill="#081827" stroke="#155e75"/>
+  <rect x="23" y="23" width="30" height="36" rx="4" fill="none" stroke="#67e8f9" stroke-width="2"/><path d="M29 34h18M29 42h18M29 50h12" stroke="#67e8f9" stroke-width="2"/>
+  <text x="72" y="36" fill="#f8fafc" font-size="22" font-weight="700">Invoice Dues Manager</text><text x="72" y="61" fill="#94a3b8" font-size="15">Billing, account tracking &amp; PDF export</text>
+ </g>
+ <g transform="translate(0 224)">
+  <rect width="420" height="82" rx="13" fill="#081827" stroke="#155e75"/>
+  <path d="M24 30h32a8 8 0 0 1 8 8v10a8 8 0 0 1-8 8H42l-10 8v-8h-8a8 8 0 0 1-8-8V38a8 8 0 0 1 8-8Z" fill="none" stroke="#67e8f9" stroke-width="2"/>
+  <text x="72" y="36" fill="#f8fafc" font-size="22" font-weight="700">Offline AI Chatbot</text><text x="72" y="61" fill="#94a3b8" font-size="15">Local AI assistant • Ollama + Flask</text>
+ </g>
+</g>
+<text x="54" y="496" fill="#64748b" font-family="Arial, sans-serif" font-size="15" letter-spacing="2">PAKISTAN  •  BS SOFTWARE ENGINEERING</text>
+<text x="1545" y="496" fill="#67e8f9" font-family="Arial, sans-serif" font-size="16" text-anchor="end">github.com/talhaali404</text>
+</svg>
